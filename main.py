@@ -2,7 +2,7 @@ import os
 
 LINE = (
     "Our Wi-Fi password is literally password. "
-    "We set it in 2019 and have felt nothing since."
+    "We set it in 2019 and just stopped caring years ago."
 )
 
 
