@@ -1,15 +1,15 @@
 import os
 
 LINE = (
-    "The Wi-Fi password is password. "
-    "We changed it in 2019 and simply stopped believing in security."
+    "Our Wi-Fi password is literally password. "
+    "We set it in 2019 and have felt nothing since."
 )
 
 
 def main():
     text = LINE.strip()
     if not 1 <= len(text) <= 120:
-        raise ValueError("punchline must be 1 to 120 characters")
+        raise ValueError("the punchline must stay within 120 characters")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
